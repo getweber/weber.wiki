@@ -8,3 +8,13 @@ One such place where such a model existed is `ember-app-kit` (EAK) which became 
 1. weber-cli should be easily installable or updatable via `pip`: `pip install -U weber`
 2. weber-cli should manage apps using a different virtualenv than the one it was installed in (leveraging the same `.env` trick we employ today
 3. weber-cli apps should be modular, with people only opting out with what they want
+
+# Workflow Example
+
+```bash
+$ weber new myapp
+$ cd myapp
+$ weber testserver
+...
+$ weber deploy --dest production
+```
